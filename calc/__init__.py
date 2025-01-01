@@ -1,4 +1,4 @@
 """Tiny calculator package."""
-from calc.ops import add
+from calc.ops import add, mul
 
-__all__ = ["add"]
+__all__ = ["add", "mul"]
