@@ -1,4 +1,4 @@
-"""Arithmetic helpers."""
+"""Arithmetic and parsing helpers."""
 
 
 def add(a: int, b: int) -> int:
